@@ -1,7 +1,9 @@
 ### 简介
+***
 BitSet 按位存储，每一位的值为0或1，用来表示某个整数是否出现过，整数的大小通过bit所在位置决定。BitSet这种设计天生具有数据去重的特性，数据的存储也非常紧凑。例如，1G的空间，有 1024*1024*1024*8=8.59*10^9bit，也就是可以表示85亿个不同的数。
 
 ### 原理
+***
 BitSet 内部维护一个long数组，每个long共64bit，每1bit表示一个整数，共可以表示64个连续整数。随着存储的元素越来越多，long数组会自动扩容。假设long数组大小为n，则BitSet大小为64n，此时可存储64n个不同整数。
 
 例如：247L用二进制表示为11101111，此时BitSet内long[0]=247L则表示同时存储了0，1，2，4，5，6，7共七个数字。
@@ -11,7 +13,7 @@ BitSet 内部维护一个long数组，每个long共64bit，每1bit表示一个�
 |7|6|5|4|3|2|1|0|
 
 ### API
-
+***
 * `void and(BitSet set)` 对此目标位 set 和参数位 set 执行逻辑与操作。
 * `void andNot(BitSet set)` 清除此 BitSet 中所有的位，其相应的位在指定的 BitSet 中已设置。
 * `void clear( )` 将此 BitSet 中的所有位设置为 false。
@@ -32,11 +34,9 @@ BitSet 内部维护一个long数组，每个long共64bit，每1bit表示一个�
 * `void xor(BitSet bitSet)` 对此位 set 和位 set 参数执行逻辑异或操作。
 
 ### 应用
-
+***
 * 数据去重和排序
-
 例如，有10亿个随机整数，剔除其中重复的数据，并按从小到大排序。
-
 方法：将10亿条数存入BitSet,然后遍历BitSet按顺序取出数据。
 ```
 BitSet s = new BitSet();
@@ -52,7 +52,6 @@ for(int i=0;i<s.length();i++){
 * 数据统计
 
 例如，某社交APP有1千万绿钻用户，1.5千万黄钻用户，计算同时是绿钻和黄钻的用户。
-
 方法：创建2个BitSet分别存放绿钻和黄钻的用户ID（ID为整数），对2个BitSet进行与操作即可得出同时是绿钻和黄钻的用户。
 ```
 BitSet sg = new BitSet();
@@ -63,9 +62,8 @@ sg.and(sy);//sg此时记录同时为绿钻和黄钻的用户ID
 ```
 
 ### 源码分析
-
+***
 下面为JDK1.8源码
-
 * BitSet 属性
 ```
 private final static int ADDRESS_BITS_PER_WORD = 6;
