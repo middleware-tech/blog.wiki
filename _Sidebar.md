@@ -13,5 +13,5 @@
 
 ***
 <div align=center>
-  <img width = '180' height ='180' src ="https://github.com/middleware-tech/blog/blob/master/resource/img/weixinma.jpg"/>
+  <img width = '160' height ='160' src ="https://github.com/middleware-tech/blog/blob/master/resource/img/weixinma.jpg"/>
 </div>
