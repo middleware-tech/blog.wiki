@@ -10,3 +10,8 @@
 * [Tomcat](https://github.com/middleware-tech/blog/wiki/Tomcat)
 * [Redis](https://github.com/middleware-tech/blog/wiki/Redis)
 * [Mysql](https://github.com/middleware-tech/blog/wiki/Mysql)
+
+***
+<div align=center>
+  <img width = '180' height ='180' src ="https://github.com/middleware-tech/blog/blob/master/resource/img/weixinma.jpg"/>
+</div>
