@@ -1,7 +1,7 @@
 ### [Java](https://github.com/middleware-tech/blog/wiki/Java)
 ***
 ```
-JVM NIO JUC Collection
+JVM NIO JUC 数据结构 算法
 ```
 
 ### [Spring](https://github.com/middleware-tech/blog/wiki/Spring)
