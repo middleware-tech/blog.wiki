@@ -19,17 +19,8 @@
 * make install  
 这条命令来进行安装（当然有些软件需要先运行 make check 或 make test 来进行一些测试），这一步一般需要你有 root 权限（因为要向系统写入文件）。
 
-### 三、扩展说明
-  Linux的用户可能知道，在Linux下安装一个应用程序时，一般先运行脚本configure，然后用make来编译源程序，在运行make install，最后运行make clean删除一些临时文件。使用上述三个自动工具，就可以生成configure脚本。运行configure脚本，就可以生成Makefile文件，然后就可以运行make、make install和make clean。  
-  configure是一个shell脚本，它可以自动设定源程序以符合各种不同平台上Unix系统的特性，并且根据系统叁数及环境产生合适的Makefile文件或是C的头文件(header file)，让源程序可以很方便地在这些不同的平台上被编译连接。  
-  这时，就可运行configure脚本了，运行configure脚本，就可产生出符合GNU规范的Makefile文件了： $ ./configure
-到此时，就可以运行make进行编译，再运行make install进行安装了，最后运行make clean删除临时文件。
-
->  make   
->  make install    
->  make clean
-
-利用configure所产生的Makefile文件有几个预设的目标可供使用，其中几个重要的简述如下：
+### 三、说明
+  在Linux下安装一个应用程序时，一般先运行脚本configure，然后用make来编译源程序，在运行make install，最后运行make clean删除一些临时文件。利用configure所产生的Makefile文件有几个预设的目标可供使用，其中几个重要的简述如下：
 * make all：产生我们设定的目标，即此范例中的可执行文件。只打make也可以，此时会开始编译原始码，然后连结，并且产生可执行文件。
 * make clean：清除编译产生的可执行文件及目标文件(object file，*.o)。
 * make distclean：除了清除可执行文件和目标文件外，把configure所产生的Makefile也清除掉。
