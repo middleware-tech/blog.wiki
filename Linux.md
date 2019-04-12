@@ -1,1 +1,2 @@
-configure、make、make install 命令
+* 命令
+   * [configure、make、make install](https://github.com/middleware-tech/blog/wiki/make)
