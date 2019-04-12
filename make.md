@@ -20,7 +20,8 @@
 这条命令来进行安装（当然有些软件需要先运行 make check 或 make test 来进行一些测试），这一步一般需要你有 root 权限（因为要向系统写入文件）。
 
 ### 三、说明
-  在Linux下安装一个应用程序时，一般先运行脚本configure，然后用make来编译源程序，在运行make install，最后运行make clean删除一些临时文件。利用configure所产生的Makefile文件有几个预设的目标可供使用，其中几个重要的简述如下：
+在Linux下安装一个应用程序时，一般先运行脚本configure，然后用make来编译源程序，在运行make install，最后运行make clean删除一些临时文件。  
+利用configure所产生的Makefile文件有几个预设的目标可供使用，其中几个重要的简述如下：
 * make all：产生我们设定的目标，即此范例中的可执行文件。只打make也可以，此时会开始编译原始码，然后连结，并且产生可执行文件。
 * make clean：清除编译产生的可执行文件及目标文件(object file，*.o)。
 * make distclean：除了清除可执行文件和目标文件外，把configure所产生的Makefile也清除掉。
