@@ -1,4 +1,4 @@
-### process
+### Process
 ***
 nginx has one master process and several worker processes.  
 * The main purpose of the master process is to read and evaluate configuration, and maintain worker processes.  
@@ -6,7 +6,7 @@ nginx has one master process and several worker processes.
 
 _The number of worker processes is defined in the configuration file and may be fixed for a given configuration or automatically adjusted to the number of available CPU cores.The optimal value depends on many factors including (but not limited to) the number of CPU cores, the number of hard disk drives that store data, and load pattern. When one is in doubt, setting it to the number of available CPU cores would be a good start._
 
-### signal
+### Signal
 ***
 To start nginx, run the executable file. Once nginx is started, it can be controlled by invoking the executable with the -s parameter. Use the following syntax:  
 
@@ -33,3 +33,13 @@ _A signal may also be sent to nginx processes with the help of Unix tools such a
 _For getting the list of all running nginx processes, the ps utility may be used, for example, in the following way:_
 
 `ps -ax | grep nginx`
+
+### Configuration
+***
+Nginx consists of modules which are controlled by directives specified in the configuration file. Directives are divided into simple directives and block directives. A simple directive consists of the name and parameters separated by spaces and ends with a semicolon (;). A block directive has the same structure as a simple directive, but instead of the semicolon it ends with a set of additional instructions surrounded by braces ({ and }). If a block directive can have other directives inside braces, it is called a context (examples: events, http, server, and location).
+
+Directives placed in the configuration file outside of any contexts are considered to be in the main context. The events and http directives reside in the main context, server in http, and location in server.
+
+The rest of a line after the # sign is considered a comment.
+
+[Nginx directives](http://nginx.org/en/docs/ngx_core_module.html#directives)
