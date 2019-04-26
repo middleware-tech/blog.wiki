@@ -9,4 +9,4 @@
 ***
 
 * [位运算](https://github.com/middleware-tech/blog/wiki/位运算)
-* [限流](https://github.com/middleware-tech/blog/wiki/限流)
+* [限流算法](https://github.com/middleware-tech/blog/wiki/限流算法)
