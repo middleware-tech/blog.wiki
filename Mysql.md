@@ -1,1 +1,1 @@
-Mysql
+* [Mysql规范](https://github.com/middleware-tech/blog/wiki/Mysql规范)
