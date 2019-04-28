@@ -9,3 +9,4 @@
 * [Converting rewrite rules](http://nginx.org/en/docs/http/converting_rewrite_rules.html)
 * [Command-line parameters](http://nginx.org/en/docs/switches.html)
 * [Development guide](http://nginx.org/en/docs/dev/development_guide.html)
+* [Configuring HTTPS servers](http://nginx.org/en/docs/http/configuring_https_servers.html)
