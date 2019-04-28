@@ -2,7 +2,6 @@
 
 ## servers
 
-
 When searching for a virtual server by name, if name matches more than one of the specified variants, e.g. both wildcard name and regular expression match, the first matching variant will be chosen, in the following order of precedence:
 
 1. exact name
@@ -10,28 +9,66 @@ When searching for a virtual server by name, if name matches more than one of th
 1. longest wildcard name ending with an asterisk, e.g. “mail.*”
 1. first matching regular expression (in order of appearance in a configuration file)
 
+A named regular expression capture can be used later as a variable:
+
+```
+server {
+    server_name   ~^(www\.)?(?<domain>.+)$;
+
+    location / {
+        root   /sites/$domain;
+    }
+}
+```
+
+The captures can also be used in digital form:
+```
+server {
+    server_name   ~^(www\.)?(.+)$;
+
+    location / {
+        root   /sites/$2;
+    }
+}
+```
+
+In catch-all server examples the strange name “_” can be seen:
+
+```
+server {
+    listen       80  default_server;
+    server_name  _;
+    return       444;
+}
+```
+
 **[Server names](http://nginx.org/en/docs/http/server_names.html)**
 
 ## location
 Now let’s look at how nginx chooses a location to process a request for a typical, simple PHP site:
 
-> server {  
-> &ensp;listen      80;  
-> &ensp;server_name example.org www.example.org;  
-> &ensp;root        /data/www;  
-> &ensp;location / {  
-> &ensp;&ensp;    index   index.html index.php;  
-> &ensp;}  
-> &ensp;location ~* \.(gif|jpg|png)$ {  
-> &ensp;&ensp;expires 30d;  
-> &ensp;}  
-> &ensp;location ~ \.php$ {  
-> &ensp;&ensp;fastcgi_pass  localhost:9000;  
-> &ensp;&ensp;fastcgi_param SCRIPT_FILENAME  
-> &ensp;&ensp;$document_root$fastcgi_script_name;  
-> &ensp;&ensp;include       fastcgi_params;  
-> &ensp;}  
-> }   
+```
+server {
+    listen      80;
+    server_name example.org www.example.org;
+    root        /data/www;
+
+    location / {
+        index   index.html index.php;
+    }
+
+    location ~* \.(gif|jpg|png)$ {
+        expires 30d;
+    }
+
+    location ~ \.php$ {
+        fastcgi_pass  localhost:9000;
+        fastcgi_param SCRIPT_FILENAME
+                      $document_root$fastcgi_script_name;
+        include       fastcgi_params;
+    }
+}
+```  
 
 Nginx first searches for the most specific prefix location given by literal strings regardless of the listed order. In the configuration above the only prefix location is “/” and since it matches any request it will be used as a last resort. Then nginx checks locations given by regular expression in the order listed in the configuration file. The first matching expression stops the search and nginx will use this location. If no regular expression matches a request, then nginx uses the most specific prefix location found earlier.
 
