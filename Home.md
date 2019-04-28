@@ -69,7 +69,7 @@ Spring-boot
 索引原理、最佳实践、SQL优化
 ```
 
-### [Kit](https://github.com/middleware-tech/blog/wiki/Kit)
+### [Log](https://github.com/middleware-tech/blog/wiki/log)
 ***
 ```
 方法和效率
