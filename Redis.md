@@ -5,4 +5,5 @@
 ---
 
 * [Redis分布式锁](https://github.com/middleware-tech/blog/wiki/redis分布式锁)
-* [Redis key的设计](https://github.com/middleware-tech/blog/wiki/rediskey的设计)
+* [Redis应用场景](https://github.com/middleware-tech/blog/wiki/redis应用场景)
+* [Redis性能优化](https://github.com/middleware-tech/blog/wiki/redis性能优化)
