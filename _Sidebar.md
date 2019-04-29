@@ -12,7 +12,6 @@
 * [Nginx](https://github.com/middleware-tech/blog/wiki/Nginx)
 * [Redis](https://github.com/middleware-tech/blog/wiki/Redis)
 * [Mysql](https://github.com/middleware-tech/blog/wiki/Mysql)
-* [Linux](https://github.com/middleware-tech/blog/wiki/Linux)
 
 ***
 <div align=center>
