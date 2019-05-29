@@ -1,7 +1,5 @@
-1. This implementation provides constant-time performance for the basic operations get and put, assuming the hash function
-disperses the elements properly among the buckets.  
-1. Iteration over
-collection views requires time proportional to the "capacity" of the HashMap instance (the number of buckets) plus its size (the number of key-value mappings).  **_Thus, it's very important not to set the initial_**
+1. This implementation provides _**constant-time performance**_ for the basic operations get and put, assuming the hash function disperses the elements properly among the buckets.  
+1. Iteration over collection views requires time proportional to the "capacity" of the HashMap instance (the number of buckets) plus its size (the number of key-value mappings).  **_Thus, it's very important not to set the initial_**
 **_capacity too high (or the load factor too low) if iteration performance is important._**
 1. An instance of HashMap has two parameters that affect its performance: _**initial capacity**_ and _**load factor**_.  The capacity is the number of buckets in the hash table, and the initial capacity is simply the capacity at the time the hash table is created.  The load factor is a measure of how full the hash table is allowed to get before its capacity is automatically increased.  When the number of entries in the hash table exceeds the product of the load factor and the current capacity, the hash table is rehashed (that is, internal data structures are rebuilt) _**so that the hash table has approximately twice the number of buckets**_.
 1. As a general rule, _**the default load factor (.75) offers a good tradeoff between time and space costs**_.  Higher values decrease the space overhead but increase the lookup cost (reflected in most of the operations of the HashMap class, including get and put).
