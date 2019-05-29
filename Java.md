@@ -5,6 +5,7 @@
 ***
 
 * [BitSet](https://github.com/middleware-tech/blog/wiki/BitSet)
+* [HashMap](https://github.com/middleware-tech/blog/wiki/HashMap)
 
 ***
 
