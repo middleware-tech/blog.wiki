@@ -7,3 +7,4 @@ collection views requires time proportional to the "capacity" of the HashMap ins
 1. As a general rule, _**the default load factor (.75) offers a good tradeoff between time and space costs**_.  Higher values decrease the space overhead but increase the lookup cost (reflected in most of the operations of the HashMap class, including get and put).
 1. If many mappings are to be stored in a HashMap instance, creating it with a sufficiently large capacity will allow
 the mappings to be stored more efficiently than letting it perform automatic rehashing as needed to grow the table.
+1. if the map is structurally modified at any time after the iterator is created, in any way except through the iterator's own remove method, the iterator will throw a ConcurrentModificationException.Thus, in the face of concurrent modification, the iterator fails quickly and cleanly, rather than risking arbitrary, non-deterministic behavior at an undetermined time in the future.
