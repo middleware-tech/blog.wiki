@@ -8,6 +8,8 @@
 * [HashMap](https://github.com/middleware-tech/blog/wiki/HashMap)
 
 ***
+* [Streams API](https://www.ibm.com/developerworks/cn/java/j-lo-java8streamapi/)
 
+***
 * [位运算](https://github.com/middleware-tech/blog/wiki/位运算)
 * [限流算法](https://github.com/middleware-tech/blog/wiki/限流算法)
