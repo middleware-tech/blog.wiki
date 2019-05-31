@@ -1,4 +1,5 @@
-* [Java Doc](https://docs.oracle.com/en/java/javase/)
+***
+* [Java 官方文档](https://docs.oracle.com/en/java/javase/)
 * [Java8 新特性](https://www.ibm.com/developerworks/cn/java/j-lo-jdk8newfeature/index.html)
 * [Java9 新特性](https://www.ibm.com/developerworks/cn/java/the-new-features-of-Java-9/index.html)
 * [Java10 新特性](https://www.ibm.com/developerworks/cn/java/the-new-features-of-Java-10/index.html)
@@ -12,6 +13,9 @@
 
 * [BitSet](https://github.com/middleware-tech/blog/wiki/BitSet)
 * [HashMap](https://github.com/middleware-tech/blog/wiki/HashMap)
+
+***
+* [线程池大小设置](https://github.com/middleware-tech/blog/wiki/线程池大小设置)
 
 ***
 * [Streams API](https://www.ibm.com/developerworks/cn/java/j-lo-java8streamapi/)
