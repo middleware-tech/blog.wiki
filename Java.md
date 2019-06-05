@@ -19,6 +19,8 @@
 
 ***
 * [Streams API](https://www.ibm.com/developerworks/cn/java/j-lo-java8streamapi/)
+* [Streams 详解](https://colobu.com/2016/03/02/Java-Stream/)
+
 
 ***
 * [位运算](https://github.com/middleware-tech/blog/wiki/位运算)
