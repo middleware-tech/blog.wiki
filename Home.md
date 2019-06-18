@@ -18,7 +18,7 @@ Spring-boot
 ### [Mybatis](https://github.com/middleware-tech/blog/wiki/Mybatis)
 ***
 ```
-架构设计、核心组件、源码分析
+原理、源码分析、最佳实践
 ```
 
 ### [Dubbo](https://github.com/middleware-tech/blog/wiki/Dubbo)
@@ -36,25 +36,25 @@ Spring-boot
 ### [Sentinel](https://github.com/middleware-tech/blog/wiki/Sentinel)
 ***
 ```
-架构设计、核心组件、源码分析
+原理、源码分析
 ```
 
 ### [Apollo](https://github.com/middleware-tech/blog/wiki/Apollo)
 ***
 ```
-架构设计、核心组件、源码分析
+原理、源码分析
 ```
 
 ### [Fescar](https://github.com/middleware-tech/blog/wiki/Fescar)
 ***
 ```
-架构设计、核心组件、源码分析
+原理、源码分析
 ```
 
 ### [Tomcat](https://github.com/middleware-tech/blog/wiki/Tomcat)
 ***
 ```
-架构设计、核心组件、源码分析、性能优化
+原理、源码分析、性能优化
 ```
 
 ### [Nginx](https://github.com/middleware-tech/blog/wiki/Nginx)
