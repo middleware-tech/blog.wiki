@@ -21,6 +21,7 @@
 ***
 * [Streams API](https://www.ibm.com/developerworks/cn/java/j-lo-java8streamapi/)
 * [Streams 详解](https://colobu.com/2016/03/02/Java-Stream/)
+* [CompletableFuture](https://www.ibm.com/developerworks/cn/java/j-cf-of-jdk8/index.html)
 
 
 ***
