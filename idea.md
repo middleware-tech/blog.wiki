@@ -1,7 +1,10 @@
-* Shift 双击 搜索文件
+* Shift双击 搜索文件
 
+* Ctrl+F，查找文本
+* Ctrl+R，替换文本
 * Ctrl+I，实现方法
-* Ctrl+X，删除行
+* Ctrl+Y，删除当前行
+* Ctrl+X，删除当前行并剪切
 * Ctrl+D，复制行
 * Ctrl+E，最近的文件
 * Ctrl+W，可以选择单词继而语句继而行继而函数
@@ -10,6 +13,7 @@
 * Ctrl+[ OR ]，可以跑到大括号的开头与结尾
 * Ctrl+F7，可以查询当前元素在当前文件中的引用，然后按 F3 可以选择
 * Ctrl+F12，可以显示当前文件的结构
+* Ctrl+"+/-"，当前方法展开、折叠
 
 * Alt+Enter 导入包
 
@@ -22,7 +26,9 @@
 * Ctrl+Shift+V，可以选择剪贴板内容并插入
 * Ctrl+Shift+U，大小写转化
 * Ctrl+Shift+E，最近更改的文件
+* Ctrl+Shift+F，全局查找
 * Ctrl+Shift+Backspace，跳转到上次编辑的地方
 * Ctrl+Shift+Space，自动补全代码
 * Ctrl+Shift+Enter，语句完成
 * Ctrl+Shift+上下方向键 移动行
+* Ctrl+Shift+"+/-"，全部展开、折叠
