@@ -13,6 +13,7 @@
 * [Redis](https://github.com/middleware-tech/blog/wiki/Redis)
 * [Mysql](https://github.com/middleware-tech/blog/wiki/Mysql)
 * [Web](https://github.com/middleware-tech/blog/wiki/web)
+* [IDEA](https://github.com/middleware-tech/blog/wiki/idea)
 
 ***
 <div align=center>
